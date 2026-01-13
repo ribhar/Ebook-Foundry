@@ -1,0 +1,131 @@
+/* core.css - Global NOC-Mode Theme & Typography */
+
+/* Fonts - Temporarily disabled as files are missing
+@font-face {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/Inter-Regular.ttf');
+}
+
+@font-face {
+    font-family: 'JetBrains Mono';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/JetBrainsMono-Regular.ttf');
+}
+
+@font-face {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    src: url('../fonts/Inter-Bold.ttf');
+}
+*/
+
+body {
+    background-color: #121212;
+    color: #E0E0E0;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    margin: 0.75in;
+    text-align: justify;
+}
+
+/* Base Typography & Logical Page Breaks */
+h1 {
+    color: #00BCEB;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 0.2em;
+    margin-top: 1.5em;
+    page-break-before: always;
+    break-before: page;
+}
+
+h2 {
+    color: #E0E0E0;
+    border-left: 3px solid #00BCEB;
+    padding-left: 10px;
+    margin-top: 2em;
+    page-break-before: always;
+    break-before: page;
+}
+
+h3 {
+    margin-top: 1.5em;
+    color: #b0b0b0;
+}
+
+div.page-break {
+    page-break-after: always;
+    break-after: page;
+}
+
+/* Media Queries for E-Readers */
+@media (max-width: 600px) {
+    body {
+        margin: 0.25in;
+        font-size: 100%;
+    }
+
+    h1 {
+        font-size: 1.5em;
+    }
+}
+
+/* Print Styling (PDF) */
+@media print {
+    body {
+        background-color: white !important;
+        color: black !important;
+        margin: 0 !important;
+        /* Margins are handled by the PDF generator */
+        text-align: justify;
+    }
+
+    /* Force background removal for all elements just in case */
+    * {
+        background-color: transparent;
+    }
+
+    /* Exceptions: Code blocks and Callouts should have light backgrounds */
+    pre,
+    code,
+    pre.cisco {
+        background-color: #f3f4f6 !important;
+        /* Light Gray */
+        color: #111827 !important;
+        /* Almost Black */
+        border: 1px solid #e5e7eb;
+    }
+
+    /* Ensure Headers are dark/readable */
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        color: #111827 !important;
+        border-bottom-color: #e5e7eb !important;
+    }
+
+    /* Keep Brand Color for H1 if desired, or make it black */
+    h1 {
+        color: #00BCEB !important;
+    }
+
+    h2 {
+        border-left-color: #00BCEB !important;
+    }
+
+    /* Page Breaks */
+    h1,
+    h2,
+    .phase-section {
+        page-break-before: always;
+        break-before: page;
+    }
+}

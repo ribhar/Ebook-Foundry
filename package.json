@@ -1,0 +1,24 @@
+{
+    "name": "ebook-foundry",
+    "version": "1.0.0",
+    "description": "A robust Node.js tool for generating beautiful Ebooks (EPUB & PDF) from Markdown.",
+    "main": "build.js",
+    "scripts": {
+        "build": "node build.js",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "ebook",
+        "pandoc",
+        "puppeteer",
+        "pdf",
+        "epub",
+        "publishing"
+    ],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "puppeteer": "^24.0.0",
+        "yargs": "^17.7.0"
+    }
+}

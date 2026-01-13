@@ -1,0 +1,78 @@
+/* local.css - styles for your book */
+
+:root {
+    --primary: #2563EB;
+    /* Blue */
+    --accent: #F59E0B;
+    /* Amber */
+    --success: #10B981;
+    /* Emerald */
+    --dark: #0f172a;
+    /* Slate 900 */
+    --code-bg: #1e1e1e;
+}
+
+/* Title Page Styling */
+.title-page {
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: right;
+    padding-top: 2rem;
+    page-break-after: always;
+    break-after: page;
+}
+
+.title-block h1 {
+    font-size: 42pt;
+    color: var(--primary);
+    margin: 0;
+    line-height: 1.1;
+    margin-bottom: 0.5em;
+    text-transform: uppercase;
+    page-break-before: avoid !important;
+    break-before: avoid !important;
+}
+
+.title-block .subtitle {
+    font-size: 18pt;
+    font-weight: 300;
+    color: #555;
+    margin-top: 10px;
+}
+
+/* Admonitions/Callouts */
+div.speed-hack {
+    padding: 15px;
+    margin: 1.5em 0;
+    border-radius: 6px;
+    background-color: #ecfdf5;
+    border: 1px solid #a7f3d0;
+}
+
+div.speed-hack::before {
+    content: "💡 PRO TIP";
+    display: block;
+    font-weight: 800;
+    color: var(--success);
+    font-size: 0.85em;
+    margin-bottom: 5px;
+}
+
+div.warning-box {
+    padding: 15px;
+    margin: 1.5em 0;
+    border-radius: 6px;
+    background-color: #fffbeb;
+    border: 1px solid #fcd34d;
+}
+
+div.warning-box::before {
+    content: "⚠️ WARNING";
+    display: block;
+    font-weight: 800;
+    color: var(--accent);
+    font-size: 0.85em;
+    margin-bottom: 5px;
+}
